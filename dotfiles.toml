@@ -1,0 +1,24 @@
+[package]
+[package.nvim]
+[[package.nvim.file]]
+source = 'nvim/init.lua'
+target = '/Users/mlabrecque/.config/nvim/init.lua'
+
+[[package.nvim.file]]
+source = 'nvim/nvim-pack-lock.json'
+target = '/Users/mlabrecque/.config/nvim/nvim-pack-lock.json'
+
+[package.'starship']
+[[package.'starship.toml'.file]]
+source = 'starship/starship.toml'
+target = '/Users/mlabrecque/.config/starship.toml'
+
+[package.zprofile]
+[[package.zprofile.file]]
+source = 'zprofile/.zprofile'
+target = '/Users/mlabrecque/.zprofile'
+
+[package.zshrc]
+[[package.zshrc.file]]
+source = 'zshrc/.zshrc'
+target = '/Users/mlabrecque/.zshrc'
