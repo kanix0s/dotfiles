@@ -13,10 +13,11 @@ vim.pack.add({
 		'https://github.com/rebelot/kanagawa.nvim',
 		'https://github.com/neovim/nvim-lspconfig',
     'https://github.com/nvim-mini/mini.nvim',
+		'https://github.com/chomosuke/typst-preview.nvim',
 })
 
 -- Set color scheme to Kanagawa
-vim.cmd.colorscheme('kanagawa')
+vim.cmd.colorscheme('kanagawa-wave')
 
 -- LSP servers (nvim-lspconfig ships the configs; binaries installed separately)
 vim.lsp.enable({ 'gopls', 'clangd', 'pyright', 'julials', 'fortls' })
@@ -54,6 +55,7 @@ require('mini.git').setup()
 require('mini.diff').setup()
 require('mini.completion').setup()
 require('mini.pairs').setup()
+require('typst-preview').setup()
 
 -- Keymappings
 vim.keymap.set('n', '<leader>ff', '<cmd>Pick files<cr>',     { desc = 'Find files' })
