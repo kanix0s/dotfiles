@@ -20,7 +20,15 @@ vim.pack.add({
 vim.cmd.colorscheme('kanagawa-wave')
 
 -- LSP servers (nvim-lspconfig ships the configs; binaries installed separately)
-vim.lsp.enable({ 'gopls', 'clangd', 'pyright', 'julials', 'fortls' })
+vim.lsp.enable({ 'gopls', 'clangd', 'pyright', 'julials', 'fortls', 'tinymist' })
+
+vim.api.nvim_create_autocmd('FileType', {
+  pattern = 'typst',
+  callback = function()
+    vim.opt_local.spell = true
+    vim.opt_local.spelllang = 'en_us'
+  end,
+})
 
 -- Enable plugins
 require('mini.icons').setup()
