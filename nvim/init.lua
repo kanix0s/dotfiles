@@ -14,6 +14,8 @@ vim.pack.add({
 		'https://github.com/neovim/nvim-lspconfig',
     'https://github.com/nvim-mini/mini.nvim',
 		'https://github.com/chomosuke/typst-preview.nvim',
+		'https://github.com/MeanderingProgrammer/render-markdown.nvim',
+		'https://github.com/obsidian-nvim/obsidian.nvim'
 })
 
 -- Set color scheme to Kanagawa
@@ -64,6 +66,8 @@ require('mini.diff').setup()
 require('mini.completion').setup()
 require('mini.pairs').setup()
 require('typst-preview').setup()
+require('obsidian-nvim').setup()
+require('render-markdown').setup()
 
 -- Keymappings
 vim.keymap.set('n', '<leader>ff', '<cmd>Pick files<cr>',     { desc = 'Find files' })
