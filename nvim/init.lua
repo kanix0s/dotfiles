@@ -66,7 +66,7 @@ require('mini.diff').setup()
 require('mini.completion').setup()
 require('mini.pairs').setup()
 require('typst-preview').setup()
-require('obsidian-nvim').setup()
+require('obsidian').setup()
 require('render-markdown').setup()
 
 -- Keymappings
