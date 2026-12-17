@@ -66,7 +66,7 @@ require('mini.diff').setup()
 require('mini.completion').setup()
 require('mini.pairs').setup()
 require('typst-preview').setup()
-require('obsidian').setup({picker = {name = "mini.pick"},})
+require('obsidian').setup({legacy_commands = false, workspaces = {name = "zettelkasten", path="~/Documents/zettelkasten"}, picker = {name = "mini.pick"},})
 require('render-markdown').setup()
 
 -- Keymappings
