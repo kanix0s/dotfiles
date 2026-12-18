@@ -4,14 +4,28 @@ A collection of all the dotfiles that I use daily for developing software on my
 Macbook.
 
 ## Contents
-All dots are managed with my [dotloom]() utility that I have been developing.
+All dotfiles are managed with [Dotloom](https://github.com/kanix0s/dotloom).
 - Neovim config
 - Rex config
 - Ghostty config
 - Lazygit config
 - ZSH config
 - Homebrew package list
-- Autoconfiguration script for fast deployment onto new machines
+- Bootstrap script for setting up a new Mac
+
+## Bootstrap a new Mac
+
+From a regular clone of this repo on an Apple Silicon Mac running macOS 26 or later:
+
+```sh
+./bootstrap.sh
+```
+
+Run it as your own user, not with `sudo`. If the Xcode Command Line Tools are missing, click **Install** in the macOS prompt. The script waits up to 45 minutes and continues automatically once the tools are ready. It installs Homebrew if needed, installs the [`Brewfile`](Brewfile) without requesting upgrades, builds Dotloom into `~/.local/bin` if needed, and applies the deployment pinned in [`commit_history.toml`](commit_history.toml). It does not run `dotloom sync` or make Git commits. You can rerun it after fixing a failed step.
+
+The checked-in manifest uses `/Users/mlabrecque`. For another account, update the absolute targets in `dotfiles.toml` and publish a new pin before running the script. When publishing changes to managed files, run `DOTLOOM_HOME="$PWD" ~/.local/bin/dotloom sync` from the repo, then commit and push the updated `commit_history.toml` along with any commits it references. A fresh clone can only apply a published pin. Keep the clone in place: deployed dotfiles link to snapshots in its `.git/dotloom` directory.
+
+Open a new login terminal when setup finishes. App sign-ins and macOS permissions (such as Accessibility for OmniWM) still need to be configured manually.
 
 ## Neovim setup
 ### Requirements

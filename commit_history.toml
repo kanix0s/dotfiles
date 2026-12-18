@@ -33,3 +33,11 @@ commit = '48bdf8e49040a3037a19d13f4962448b518632b0'
 [[deployment]]
 version = 8
 commit = 'b0f81a97041bfa131c7f108745839c2902a43d22'
+
+[[deployment]]
+version = 9
+commit = 'fb4f2ee5102e541a786f4611a7a39b0df440c218'
+
+[[deployment]]
+version = 10
+commit = '5029d9c0ed2f683829107017ea8675bd56ee8d4e'

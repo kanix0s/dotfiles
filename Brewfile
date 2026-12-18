@@ -30,6 +30,8 @@ brew "gopls"
 brew "juliaup"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
+# Provides npm for the Pyright entry below
+brew "node"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # AI agent toolkit
@@ -76,6 +78,8 @@ cask "gimp"
 cask "helium-browser"
 # Music tagger
 cask "musicbrainz-picard"
+# Tiling window manager configured by this repo
+cask "omniwm"
 # Minecraft launcher
 cask "prismlauncher"
 # Bridges Proton Mail to email clients supporting IMAP and SMTP protocols
@@ -90,6 +94,8 @@ cask "rectangle"
 cask "rex-app"
 # Data science software focusing on R and Python
 cask "rstudio"
+# Menu bar configured by this repo
+cask "stablebar"
 # Video game digital distribution service
 cask "steam"
 # Mesh VPN based on WireGuard
@@ -101,7 +107,6 @@ cask "vlc"
 # Run local AI models on Apple Silicon
 cask "vmlx"
 go "golang.org/x/tools/gopls"
-go "gostow"
 uv "fortls"
 uv "lookatmyquant", source: "git+https://github.com/ShinMegamiBoson/lookatmyquant.git"
 npm "pyright"
