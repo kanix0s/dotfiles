@@ -66,7 +66,70 @@ require('mini.diff').setup()
 require('mini.completion').setup()
 require('mini.pairs').setup()
 require('typst-preview').setup()
-require('obsidian').setup({legacy_commands = false, workspaces = {{name = "zettelkasten", path="~/Documents/zettelkasten"},}, picker = {name = "mini.pick"},})
+local zettel_id_pattern = '^' .. string.rep('%d', 12) .. '%-[a-z0-9][a-z0-9%-]*$'
+
+require('obsidian').setup({
+  legacy_commands = false,
+  workspaces = { { name = 'zettelkasten', path = '~/Documents/zettelkasten' } },
+  picker = { name = 'mini.pick' },
+  notes_subdir = '01 - Inbox',
+  new_notes_location = 'notes_subdir',
+  note = { template = 'thought.md' },
+  note_id_func = function(title)
+    assert(title, 'Enter a title for the new zettel')
+    if title:match(zettel_id_pattern) and not title:find('--', 1, true) and not vim.endswith(title, '-') then
+      return title
+    end
+    local slug = vim.fn.tolower(title):gsub('[^a-z0-9]+', '-'):gsub('^-', ''):gsub('-$', '')
+    assert(slug ~= '', 'The zettel title needs at least one letter or digit')
+    return os.date('%Y%m%d%H%M') .. '-' .. slug
+  end,
+  note_path_func = function(spec)
+    local path = spec.dir / (spec.id .. '.md')
+    assert(not vim.uv.fs_lstat(tostring(path)), 'Note already exists: ' .. tostring(path))
+    return path
+  end,
+  frontmatter = { enabled = false }, -- Keep the vault's YAML exactly as written.
+  templates = {
+    folder = '99 - Metadata/templates',
+    date_format = 'YYYY-MM-DD',
+    customizations = {
+      thought = { notes_subdir = '01 - Inbox' },
+      input = { notes_subdir = '02 - Input' },
+      output = { notes_subdir = '03 - Output' },
+      poem = { notes_subdir = '04 - Poetry' },
+    },
+    substitutions = {
+      date = function(ctx, format)
+        -- A supplied timestamp can be older than today; keep `created` in sync with it.
+        local id = ctx.type == 'clone_template' and tostring(ctx.partial_note.id)
+        if not format and id and id:match(zettel_id_pattern) then
+          return id:sub(1, 4) .. '-' .. id:sub(5, 6) .. '-' .. id:sub(7, 8)
+        end
+        return require('obsidian.date').format(os.time(), format or Obsidian.opts.templates.date_format)
+      end,
+    },
+  },
+  link = {
+    format = 'shortest',
+    auto_update = false,
+    style = function(opts)
+      local path = tostring(opts.path or '')
+      if path ~= '' then
+        path = vim.fs.basename(path):gsub('%.md$', '')
+      elseif not opts.anchor and not opts.block then
+        path = opts.label or '' -- Display label for the completion menu, not inserted text.
+      end
+      local anchor = opts.anchor
+      if type(anchor) == 'table' then anchor = '#' .. anchor.header end
+      return require('obsidian.builtin').wiki_link({ path = path, anchor = anchor, block = opts.block })
+    end,
+  },
+  completion = { create_new = false },
+  attachments = { folder = '/99 - Metadata/attachments' },
+  daily_notes = { enabled = false },
+  ui = { enable = false }, -- render-markdown.nvim handles display.
+})
 require('render-markdown').setup()
 
 -- Keymappings
