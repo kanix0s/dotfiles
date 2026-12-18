@@ -70,7 +70,7 @@ local zettel_id_pattern = '^' .. string.rep('%d', 12) .. '%-[a-z0-9][a-z0-9%-]*$
 
 require('obsidian').setup({
   legacy_commands = false,
-  workspaces = { { name = 'zettelkasten', path = '~/Documents/zettelkasten' } },
+  workspaces = { { name = 'zettelkasten', path = '~/Documents/Documents - MattBook/zettelkasten' } },
   picker = { name = 'mini.pick' },
   notes_subdir = '01 - Inbox',
   new_notes_location = 'notes_subdir',
