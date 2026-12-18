@@ -1,0 +1,21 @@
+{
+  "files" : {
+    "Noctalia-LICENSE.txt" : "8c6ebeb86be0f0315519c2d02d979d27b1149daca4247614fdbce0252dacf197",
+    "README.md" : "a8ca89bd9e528331f5a1cb48e342d88f39e121655637ac7e0f08b9f40c298186",
+    "lib\/look.luau" : "7ba668628270fe9a28f0da2a32c446154cd548b37c4cf2620c32e75598a2eb97",
+    "lib\/notification-style.luau" : "5e8fb8bb3d1a41016370600bd85bd79e3e53e3dcab0441c3688da08dfb60471b",
+    "lib\/panel-frame.luau" : "4e230370aa70f464e9a41d72811cbfc54cd6064e9d7eec2d2f6c782b38b09d5e",
+    "lib\/panel.luau" : "bafe3bbd35968e1fc071a6c305f72fe6f083a7c55eb9132dc6ccbfa9cb97dea5",
+    "shell.luau" : "7e2f894fc3335ec83dcf9c968eb0c2af4327eacd095edb35b94c222174b5c477",
+    "style.luau" : "ec2f793f57808b17342f1e966298409799f127b0981720bf68b165789b41e3a0",
+    "themes\/nocturne.luau" : "2b6d1a0f77804d4e336fde5fa182c2a157f1f341cd2c6f222098d3a6ffccc968"
+  },
+  "origin" : {
+    "kind" : "style",
+    "path" : "styles\/nocturne",
+    "repository" : 1079924730
+  },
+  "payload" : "8454247bb6fe45a18709c342b9f9958fb72752ade3deefe322f8851dfdb2a61f",
+  "source" : "github:OmniNull\/OmniWM@v0.9.5",
+  "version" : "2.1.0"
+}

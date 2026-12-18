@@ -8,7 +8,444 @@ target = '/Users/mlabrecque/.config/nvim/init.lua'
 source = 'nvim/nvim-pack-lock.json'
 target = '/Users/mlabrecque/.config/nvim/nvim-pack-lock.json'
 
-[package.'starship']
+[package.omniwm]
+[[package.omniwm.file]]
+source = 'omniwm/omniwm-config.d.luau'
+target = '/Users/mlabrecque/.config/omniwm/omniwm-config.d.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/.luaurc'
+target = '/Users/mlabrecque/.config/omniwm/shell/.luaurc'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/.manifest.json'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/.manifest.json'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/actions.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/actions.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/audio.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/audio.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/battery.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/battery.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/bluetooth.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/bluetooth.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/calendar.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/calendar.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/effects.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/effects.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/input-source.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/input-source.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/keyboard-mode.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/keyboard-mode.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/layout-mark.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/layout-mark.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/look.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/look.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/media.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/media.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/menu-button.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/menu-button.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/notification-presentation.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/notification-presentation.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/notification-style.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/notification-style.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/notification-time.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/notification-time.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/skin.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/skin.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/stats.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/stats.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/weather.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/weather.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/wifi.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/wifi.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/lib/world-clock.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/lib/world-clock.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-aurora.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-aurora.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-burn.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-burn.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-circle.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-circle.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-dissolve.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-dissolve.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-genie.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-genie.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-glow.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-glow.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-pixelate.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-pixelate.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-ring.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-ring.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-rotating-border.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-rotating-border.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-sheen.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-sheen.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-smoke.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-smoke.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/effects-wipe.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/effects-wipe.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shaders/liquid.metal'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shaders/liquid.metal'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/shell.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/shell.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/catppuccin.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/catppuccin.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/dracula.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/dracula.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/everforest.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/everforest.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/gruvbox.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/gruvbox.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/kanagawa.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/kanagawa.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/monolith.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/monolith.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/nord.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/nord.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/rose-pine.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/rose-pine.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/themes/tokyo-night.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/themes/tokyo-night.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/active-window/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/active-window/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/active-window/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/active-window/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/app-menu/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/app-menu/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/apple-menu/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/apple-menu/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/battery/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/battery/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/battery-details/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/battery-details/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/battery-details/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/battery-details/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/bluetooth/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/bluetooth/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/calendar/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/calendar/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/calendar/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/calendar/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/clock/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/clock/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/clock/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/clock/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/command-palette/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/command-palette/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/control-center/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/control-center/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/control-center/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/control-center/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/effects-lab/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/effects-lab/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/effects-lab/sample.png'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/effects-lab/sample.png'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/focus-ribbon/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/focus-ribbon/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/hidden-bar/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/hidden-bar/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/hidden-bar-menu/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/hidden-bar-menu/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/input-source/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/input-source/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/launcher/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/launcher/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/launcher/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/launcher/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/media/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/media/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/notifications/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/notifications/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/notifications/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/notifications/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/omniwm/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/omniwm/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/omniwm/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/omniwm/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/privacy/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/privacy/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/privacy/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/privacy/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/scratchpads/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/scratchpads/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/scratchpads/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/scratchpads/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/stats/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/stats/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/stats/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/stats/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/status-item/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/status-item/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/status-item/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/status-item/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/system-stats/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/system-stats/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/volume/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/volume/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/volume/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/volume/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/weather/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/weather/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/weather/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/weather/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/wifi/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/wifi/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/wifi-networks/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/wifi-networks/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/workspaces/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/workspaces/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/workspaces/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/workspaces/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/world-clock/init.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/world-clock/init.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/default/widgets/world-clock/settings.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/default/widgets/world-clock/settings.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/.omniwm-style.json'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/.omniwm-style.json'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/Noctalia-LICENSE.txt'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/Noctalia-LICENSE.txt'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/README.md'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/README.md'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/lib/look.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/lib/look.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/lib/notification-style.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/lib/notification-style.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/lib/panel-frame.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/lib/panel-frame.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/lib/panel.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/lib/panel.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/shell.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/shell.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/style.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/style.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/nocturne/themes/nocturne.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/nocturne/themes/nocturne.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/omniwm.d.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/omniwm.d.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/shell.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/shell.luau'
+
+[[package.omniwm.file]]
+source = 'omniwm/shell/themes/wallpaper.luau'
+target = '/Users/mlabrecque/.config/omniwm/shell/themes/wallpaper.luau'
+
+[package.stablebar]
+[[package.stablebar.file]]
+source = 'stablebar/config.json'
+target = '/Users/mlabrecque/.config/stablebar/config.json'
+
+[package.starship]
+file = []
+
+[package.'starship.toml']
 [[package.'starship.toml'.file]]
 source = 'starship/starship.toml'
 target = '/Users/mlabrecque/.config/starship.toml'

@@ -1,0 +1,113 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Seb-GRAF/StableBar/v0.22.0/stablebar.schema.json",
+  "theme": {
+    "id": "clear"
+  },
+  "bar": {
+    "offset": 0,
+    "belowMenuBar": false,
+    "keepWindowsClear": false,
+    "motion": "none",
+    "menuBarRevealDelay": 250,
+    "hideMenuBar": true
+  },
+  "widgets": [
+    {
+      "id": "apple",
+      "position": "left",
+      "type": "appleMenu"
+    },
+    {
+      "id": "widget-907d1d19",
+      "position": "left",
+      "type": "workspaces",
+      "workspace": {
+        "focusedWindowStyle": null,
+        "magnification": null,
+        "badges": null,
+        "windows": false,
+        "style": {
+          "show": "both"
+        }
+      }
+    },
+    {
+      "expandOnHover": true,
+      "id": "app-menu",
+      "position": "left",
+      "type": "appMenu"
+    },
+    {
+      "details": true,
+      "format": "EEE d MMM  HH:mm",
+      "id": "clock",
+      "layout": {
+        "children": [
+          {
+            "field": "date",
+            "role": "secondary",
+            "type": "field"
+          },
+          {
+            "field": "time",
+            "role": "time",
+            "type": "field"
+          }
+        ],
+        "type": "row"
+      },
+      "position": "right",
+      "type": "clock"
+    },
+    {
+      "id": "menu-bar-items",
+      "position": "right",
+      "type": "menuBarItems",
+      "shown": [
+        "symbol",
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.focusmode"
+        },
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.sound"
+        },
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.wifi"
+        },
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.battery"
+        },
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.controlcenter"
+        }
+      ],
+      "hidden": [
+        {
+          "app": "com.apple.controlcenter",
+          "item": "com.apple.menuextra.clock"
+        }
+      ]
+    }
+  ],
+  "workspaceSource": "omniwm",
+  "profiles": [
+    {
+      "configuration": {
+        "groups": {
+          "spaces": {
+            "members": []
+          }
+        }
+      },
+      "name": "Glass edits",
+      "when": {
+        "theme": "glass"
+      }
+    }
+  ]
+}
