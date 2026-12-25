@@ -1,6 +1,4 @@
-{ ... }:
-
-{
+{...}: {
   # Homebrew is managed declaratively by nix-darwin's homebrew module, which
   # generates the Brewfile at activation time. CLI toolchains are Nix packages
   # in home/packages.nix; this file is casks plus one tool nixpkgs lacks.
@@ -35,11 +33,13 @@
       "anki"
       "bitwarden"
       "caffeine"
-			"chatgpt"
+      "chatgpt"
+      "calibre"
       "font-caskaydia-cove-nerd-font"
       "ghostty"
       "gimp"
       "helium-browser"
+      "orion"
       "musicbrainz-picard"
       "obsidian"
       "prismlauncher"
@@ -48,7 +48,6 @@
       "qbittorrent"
       "rectangle"
       "rex-app"
-      "rstudio"
       "steam"
       "tailscale-app"
       "tinycast"
@@ -58,13 +57,8 @@
       }
       "vesktop"
       "vlc"
+      "zed"
     ];
-
-    # nixpkgs has no lookatmyquant. brew bundle shells out to `uv` on PATH,
-    # which after this migration is the Nix package from home/packages.nix.
-    extraConfig = ''
-      uv "lookatmyquant", source: "git+https://github.com/ShinMegamiBoson/lookatmyquant.git"
-    '';
 
     # Fully declarative: remove Homebrew packages not listed here.
     # ("uninstall" keeps cask data; "zap" also removes cask remnants.)

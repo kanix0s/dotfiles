@@ -22,7 +22,10 @@ vim.pack.add({
 vim.cmd.colorscheme('kanagawa-wave')
 
 -- LSP servers (nvim-lspconfig ships the configs; binaries installed separately)
-vim.lsp.enable({ 'gopls', 'clangd', 'pyright', 'julials', 'fortls', 'tinymist' })
+vim.lsp.enable({
+  'gopls', 'clangd', 'pyright', 'julials', 'fortls', 'tinymist',
+  'rust_analyzer', 'ts_ls',
+})
 
 vim.api.nvim_create_autocmd('FileType', {
   pattern = 'typst',

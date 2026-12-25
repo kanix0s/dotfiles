@@ -9,11 +9,13 @@
       pkgs = nixpkgs.legacyPackages.${system};
     in {
       devShells.${system}.default = pkgs.mkShell {
-        packages = with pkgs; [
-          julia
-          # Add Julia packages from nixpkgs with:
-          #   (julia.withPackages [ "Plots" "DataFrames" ])
+        packages = [
+          (pkgs.julia-bin.withPackages [ "LanguageServer" ])
         ];
+        # Keep Pkg writes in the project even before it has a Project.toml.
+        shellHook = ''
+          export JULIA_PROJECT="$PWD"
+        '';
       };
     };
 }
