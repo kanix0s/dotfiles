@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   # CLI toolchains. These used to be Homebrew formulae; nixpkgs-unstable
   # (the flake input) provides them instead. GUI apps stay in
   # modules/homebrew.nix.
@@ -18,8 +16,8 @@
     bat
     btop
     cf
-    cowsay
-		codex
+    colima
+    docker
     fastfetch
     fd
     ffmpeg
@@ -32,6 +30,7 @@
     opencode
     ripgrep
     tinymist
+    tinyvoice-app
     tree
     tree-sitter
     typst

@@ -1,7 +1,7 @@
 {...}: {
   # Homebrew is managed declaratively by nix-darwin's homebrew module, which
   # generates the Brewfile at activation time. CLI toolchains are Nix packages
-  # in home/packages.nix; this file is casks plus one tool nixpkgs lacks.
+  # in home/packages.nix; this file is GUI casks only.
   #
   # Note: enabling this module does not install Homebrew itself. Install
   # Homebrew once first (https://brew.sh) if needed.
@@ -23,22 +23,18 @@
         clone_target = "https://github.com/FelixKratz/homebrew-formulae";
         trusted = true;
       }
-      {
-        name = "kanix0s/tinyvoice";
-        trusted = true;
-      }
     ];
 
     casks = [
       "anki"
       "bitwarden"
       "caffeine"
-      "chatgpt"
       "calibre"
+      "chatgpt"
       "font-caskaydia-cove-nerd-font"
       "ghostty"
       "gimp"
-      "helium-browser"
+      "hermes-desktop"
       "orion"
       "musicbrainz-picard"
       "obsidian"
@@ -47,14 +43,10 @@
       "protonvpn"
       "qbittorrent"
       "rectangle"
-      "rex-app"
       "steam"
       "tailscale-app"
       "tinycast"
-      {
-        name = "kanix0s/tinyvoice/tinyvoice";
-        trusted = true;
-      }
+      "utm"
       "vesktop"
       "vlc"
       "zed"

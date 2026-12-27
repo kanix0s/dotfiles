@@ -1,6 +1,9 @@
-{ ... }:
+{tinyvoice, ...}: {
+  # TinyVoice is built from its own flake (../Tinyvoice). Its overlay adds
+  # tinyvoice-app (the .app bundle), tinyvoice (CLI), whisper-cli and
+  # apple-cleanup to pkgs.
+  nixpkgs.overlays = [tinyvoice.overlays.default];
 
-{
   home-manager = {
     # Use the same nixpkgs-unstable instance as nix-darwin for all HM packages.
     useGlobalPkgs = true;
