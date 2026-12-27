@@ -13,9 +13,34 @@
         # Scrolling Niri columns are the default window behavior.
         general = { defaultLayoutType = "niri" },
 
-        # Inner gap between tiled windows, in points.
-        gaps = { size = 4 },
-        outer = { left = 4, right = 4, top = 4, bottom = 4 }
+        # 4pt gaps between tiled windows and at the screen edges.
+        gaps = {
+          size = 4,
+          outer = { left = 4, right = 4, top = 4, bottom = 4 },
+        },
+
+        # No border around the focused window.
+        borders = { enabled = false },
+
+        # Routing map for directional focus, window moves and mouse warp:
+        # the DELL S2725QS sits above the built-in display on the desk
+        # (gridRow 0 is the top). macOS keeps its own arrangement for
+        # window placement.
+        routing = {
+          mode = "custom",
+          arrangements = {
+            {
+              id = "07A97550-DB99-405C-9AAE-FA9EE24D4470",
+              monitors = {
+                { gridColumn = 0, gridRow = 0, monitorName = "DELL S2725QS" },
+                { gridColumn = 0, gridRow = 1, monitorName = "Built-in Retina Display" },
+              },
+            },
+          },
+        },
+
+        # No workspace bar: keep the standard macOS menu bar visible.
+        workspaceBar = { enabled = false },
       }
 
       return settings
