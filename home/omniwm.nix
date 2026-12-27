@@ -10,22 +10,22 @@
       --!strict
 
       local settings: OmniWMSettings = {
-        # Scrolling Niri columns are the default window behavior.
+        -- Scrolling Niri columns are the default window behavior.
         general = { defaultLayoutType = "niri" },
 
-        # 4pt gaps between tiled windows and at the screen edges.
+        -- 4pt gaps between tiled windows and at the screen edges.
         gaps = {
           size = 4,
           outer = { left = 4, right = 4, top = 4, bottom = 4 },
         },
 
-        # No border around the focused window.
+        -- No border around the focused window.
         borders = { enabled = false },
 
-        # Routing map for directional focus, window moves and mouse warp:
-        # the DELL S2725QS sits above the built-in display on the desk
-        # (gridRow 0 is the top). macOS keeps its own arrangement for
-        # window placement.
+        -- Routing map for directional focus, window moves and mouse warp:
+        -- the DELL S2725QS sits above the built-in display on the desk
+        -- (gridRow 0 is the top). macOS keeps its own arrangement for
+        -- window placement.
         routing = {
           mode = "custom",
           arrangements = {
@@ -39,7 +39,7 @@
           },
         },
 
-        # No workspace bar: keep the standard macOS menu bar visible.
+        -- No workspace bar: keep the standard macOS menu bar visible.
         workspaceBar = { enabled = false },
       }
 
@@ -65,6 +65,11 @@
       bind("J", "down")
       bind("K", "up")
       bind("L", "right")
+
+      -- Cmd+H would hide the focused app's windows. OmniWM consumes bound
+      -- presses before apps see them, so an empty callback deadens the
+      -- shortcut system-wide (the Hide menu item still works by mouse).
+      wm.keymap.set("Command+H", function() end, { label = "No-op (Cmd+H hide)" })
     '';
   };
 }
