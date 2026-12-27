@@ -41,6 +41,22 @@
 
         -- No workspace bar: keep the standard macOS menu bar visible.
         workspaceBar = { enabled = false },
+
+        -- Workspaces 1-4 live on the secondary display (DELL) and 5-8 on
+        -- the built-in display when dual monitors are enabled; workspace 9
+        -- is gone (a supplied list replaces the whole saved list). With
+        -- only the built-in attached, 1-4 have no home until the DELL
+        -- returns. layoutType "default" follows general.defaultLayoutType.
+        workspaces = {
+          { id = "DEC90A33-EF2F-42B2-9A51-E50CC08433F5", name = "1", layoutType = "default", monitorAssignment = { type = "secondary" } },
+          { id = "341B44A4-24D2-4958-A72A-1A1556177EFB", name = "2", layoutType = "default", monitorAssignment = { type = "secondary" } },
+          { id = "A23E840F-9B8B-4EDD-A6CC-592E331935CC", name = "3", layoutType = "default", monitorAssignment = { type = "secondary" } },
+          { id = "29AA7D54-2B7A-445F-8B02-44D67AE90262", name = "4", layoutType = "default", monitorAssignment = { type = "secondary" } },
+          { id = "C3ECEA0E-E04B-4206-9DE4-F5BF96E44F91", name = "5", layoutType = "default", monitorAssignment = { type = "main" } },
+          { id = "8F968ABB-F40F-4490-AFE5-42D46619DFB6", name = "6", layoutType = "default", monitorAssignment = { type = "main" } },
+          { id = "343FB79C-41D1-481F-BF5A-248A2D23959A", name = "7", layoutType = "default", monitorAssignment = { type = "main" } },
+          { id = "D946A910-7D97-4DF4-9EA6-145AA8EC8BCC", name = "8", layoutType = "default", monitorAssignment = { type = "main" } },
+        },
       }
 
       return settings
