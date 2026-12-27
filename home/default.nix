@@ -5,7 +5,6 @@
     ./zsh.nix
     ./starship.nix
     ./nvim.nix
-    ./omniwm.nix
   ];
 
   home = {
