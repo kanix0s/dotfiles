@@ -1,12 +1,11 @@
-{ ... }:
-
-{
+{...}: {
   imports = [
     ./packages.nix
     ./direnv.nix
     ./zsh.nix
     ./starship.nix
     ./nvim.nix
+    ./omniwm.nix
   ];
 
   home = {
