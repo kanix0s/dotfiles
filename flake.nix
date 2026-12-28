@@ -76,6 +76,10 @@
         description = "Fortran dev shell";
         path = ./templates/fortran;
       };
+      python = {
+        description = "Python dev shell";
+        path = ./templates/python;
+      };
     };
   };
 }
