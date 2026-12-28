@@ -42,7 +42,6 @@
       "rectangle"
       "tailscale-app"
       "tinycast"
-      "utm"
       "vesktop"
       "vlc"
       "zed"
