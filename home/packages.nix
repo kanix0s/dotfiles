@@ -16,9 +16,7 @@
     bat
     btop
     cf
-    colima
-    docker
-    fastfetch
+    codex
     fd
     ffmpeg
     fnm
