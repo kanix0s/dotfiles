@@ -1,5 +1,5 @@
 {
-  description = "Rust dev shell";
+  description = "Python dev shell";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
@@ -10,11 +10,10 @@
     in {
       devShells.${system}.default = pkgs.mkShell {
         packages = with pkgs; [
-          rustc
-          cargo
-          rustfmt
-          clippy
-          rust-analyzer
+          # Add per-project tools here, then run: nix develop
+            python315
+            uv
+            pylint
         ];
       };
     };
