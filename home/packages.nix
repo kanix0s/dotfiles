@@ -25,7 +25,6 @@
     git
     git-filter-repo
     neovim
-    opencode
     ripgrep
     tinymist
     tinyvoice-app
