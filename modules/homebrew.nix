@@ -42,6 +42,7 @@
       "rectangle"
       "tailscale-app"
       "tinycast"
+      "visual-studio-code"
       "vesktop"
       "vlc"
       "zed"
