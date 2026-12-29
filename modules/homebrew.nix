@@ -15,10 +15,6 @@
 
     taps = [
       {
-        name = "can1357/tap";
-        trusted = true;
-      }
-      {
         name = "felixkratz/formulae";
         clone_target = "https://github.com/FelixKratz/homebrew-formulae";
         trusted = true;
