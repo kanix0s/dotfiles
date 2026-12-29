@@ -30,7 +30,6 @@
       "bitwarden"
       "caffeine"
       "calibre"
-      "chatgpt"
       "font-caskaydia-cove-nerd-font"
       "ghostty"
       "gimp"
