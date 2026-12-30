@@ -9,8 +9,8 @@ Home Manager runs as part of nix-darwin and shares its pinned nixpkgs input.
 - `hosts/macbook/default.nix` defines the host, user, and Nix settings.
 - `modules/system.nix` manages macOS defaults. `modules/homebrew.nix` manages
   Homebrew apps and tools that need Brew.
-- `home/` manages user packages and shell settings. `init.lua` is the source
-  for the Home Manager-managed Neovim configuration.
+- `home/` manages user packages and shell settings. `home/nvim.nix` is the source
+  for the Nixvim configuration.
 - `templates/` contains standalone project flakes and their `.envrc` files.
   The root flake exports them for `flake-init`.
 

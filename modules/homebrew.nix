@@ -14,6 +14,7 @@
     enableZshIntegration = false;
 
     taps = [
+      "anomalyco/tap"
       {
         name = "felixkratz/formulae";
         clone_target = "https://github.com/FelixKratz/homebrew-formulae";
@@ -26,21 +27,21 @@
       "bitwarden"
       "caffeine"
       "calibre"
+      "chatgpt"
       "font-caskaydia-cove-nerd-font"
-      "ghostty"
       "gimp"
       "orion"
       "obsidian"
       "proton-mail-bridge"
       "protonvpn"
       "qbittorrent"
-      "rectangle"
+      "rex-app"
+      "anomalyco/tap/spaceman"
       "tailscale-app"
       "tinycast"
       "visual-studio-code"
       "vesktop"
       "vlc"
-      "zed"
     ];
 
     # Fully declarative: remove Homebrew packages not listed here.

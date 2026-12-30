@@ -15,6 +15,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nixvim = {
+      url = "github:nix-community/nixvim";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Local checkout of the TinyVoice flake; switch to
     # github:kanix0s/tinyvoice once the flake is pushed.
     tinyvoice = {
@@ -29,6 +34,7 @@
     nix-darwin,
     home-manager,
     tinyvoice,
+    nixvim,
   }: let
     system = "aarch64-darwin";
   in {
@@ -36,6 +42,7 @@
       specialArgs = {inherit tinyvoice;};
       modules = [
         home-manager.darwinModules.home-manager
+        {home-manager.sharedModules = [nixvim.homeModules.nixvim];}
         ./hosts/macbook/default.nix
         ./modules/homebrew.nix
         ./modules/home-manager.nix
